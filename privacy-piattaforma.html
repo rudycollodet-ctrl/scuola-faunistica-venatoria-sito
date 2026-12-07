@@ -59,6 +59,15 @@
     .head img{height:46px}
   }
   @media print{ header{background:none;color:#000} .head h1{color:#000} .back,nav.toc{display:none} body{background:#fff} .card{border:none;box-shadow:none} }
+
+  /* stessa grafica della home */
+  :root{--forest:#0F3311;--brown:#0F3311;--gold-hi:#F4CE5A}
+  header{background:#0F3311;position:relative;overflow:visible;padding-bottom:6px}
+  header::after{content:"";position:absolute;inset:auto;left:0;top:calc(100% - 1px);width:100%;height:clamp(22px,3.5vw,50px);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2070%27%20preserveAspectRatio%3D%27none%27%3E%3Cg%20transform%3D%27rotate%28180%20720%2035%29%27%3E%3Cpath%20fill%3D%27%23D9A928%27%20d%3D%27M0%2070V8C140%2042%20340%2059%20540%2055C740%2051%20920%20-5%201110%201C1240%205%201360%2030%201440%2052V70Z%27/%3E%3Cpath%20fill%3D%27%230F3311%27%20d%3D%27M0%2070V18C140%2050%20340%2066%20540%2062C740%2058%20920%208%201110%2012C1240%2014%201360%2038%201440%2056V70Z%27/%3E%3C/g%3E%3C/svg%3E") 0 0/100% 100% no-repeat;pointer-events:none}
+  main{padding-top:clamp(34px,5vw,64px)}
+  footer{position:relative;background:#0F3311;color:#C6D2B6;margin-top:clamp(50px,7vw,90px);max-width:none;padding:26px 18px 30px;text-align:center;border:0}
+  footer a{color:#F4CE5A}
+  footer::before{content:"";position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:clamp(22px,3.5vw,50px);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201440%2070%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20fill%3D%27%23D9A928%27%20d%3D%27M0%2070V8C140%2042%20340%2059%20540%2055C740%2051%20920%20-5%201110%201C1240%205%201360%2030%201440%2052V70Z%27/%3E%3Cpath%20fill%3D%27%230F3311%27%20d%3D%27M0%2070V18C140%2050%20340%2066%20540%2062C740%2058%20920%208%201110%2012C1240%2014%201360%2038%201440%2056V70Z%27/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;pointer-events:none}
 </style>
 </head>
 <body>
